@@ -14,7 +14,7 @@ superpowers. And as agents make all our code feel more like the unknowable
 distributed systems of yesteryear, perhaps DST can help us ship all kinds of
 code faster, with fewer bugs.
 
-<img src="/static/qcon-labyrinth/slide02.png" alt="Title slide" max-height="400px">
+<img src="/static/qcon-labyrinth/slide02.png" alt="Speaker details slide" max-height="400px">
 
 [Tanya Reilly][tanya], who's wonderful and the author of [The Staff Engineer's
 Path][staffeng], invited me to talk about DST and agent guardrails at this
@@ -22,7 +22,7 @@ year's QCon San Francisco. My [slides are online](slides) and [downloadable as
 a PDF][slides-pdf], and a [recording of the talk][vid] is available on the QCon
 website. You do need to be logged in to watch the recording, though!
 
-<img src="/static/qcon-labyrinth/slide03.png" alt="Title slide" max-height="400px">
+<img src="/static/qcon-labyrinth/slide03.png" alt="Slide on PBT, state, non-determinism, and state space explosion" max-height="400px">
 
 I wish I'd spent a little more time rehearsing my timing, but I was happy with
 the talk and especially happy with my craft-project slides. They took forever
